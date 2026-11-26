@@ -30,11 +30,12 @@
 |---|---|---|---|
 | `published/linkedin-2025-04-eric-wong-ai-shifts.md` | 2025-04 | Published on LinkedIn (2 likes) | ~1,000 chars |
 | `published/linkedin-2026-10-17-eric-wong-ai-finance-6mo-retrospective.md` | 2026-10-17 | **Published on LinkedIn 2026-11-01** (v6) | 1,792 chars |
+| `published/linkedin-2026-11-26-eric-wong-bank-data-digitisation.md` | 2026-11-26 | **Published on LinkedIn 2026-11-26** | 2,394 chars |
 
 ## Publication status
 - **Approved**: 4 projects (Bezos ch02 Princeton, voting-machine, regret-minimization, world-is-game-npc)
 - **Drafted**: 12 angles
-- **Published on LinkedIn**: 2 — the 2025-04 AI shifts post, and the 2026-10-17 Workday/Bhusri post (published 2026-11-01)
+- **Published on LinkedIn**: 3 — the 2025-04 AI shifts post, and the 2026-10-17 Workday/Bhusri post (published 2026-11-01), and the 2026-11-26 bank-data/digitisation post (published 2026-11-26)
 - **AI × Accounting series**: 5 parts drafted 2026-10-28, all awaiting Eric's review; none published
 
 ## Workflow
